@@ -1,0 +1,107 @@
+{
+  "Tsjûkemar Ulesprong": {
+    "lat": 52.91287,
+    "lon": 5.77981,
+    "water": "Tsjûkemar",
+    "offset_east_in_meters": 40,
+    "offset_north_in_meters": -410
+  },
+  "Heeg.": {
+    "lat": 52.96471,
+    "lon": 5.60763,
+    "water": "Hegemer Mar",
+    "offset_east_in_meters": -260,
+    "offset_north_in_meters": -380
+  },
+  "Grutte Wielen": {
+    "lat": 53.21894,
+    "lon": 5.86931,
+    "water": "Grutte Wielen",
+    "offset_east_in_meters": 130,
+    "offset_north_in_meters": 320
+  },
+  "Langwarder Wielen": {
+    "lat": 52.96239,
+    "lon": 5.72161,
+    "water": "Langwarder Wielen",
+    "offset_east_in_meters": 260,
+    "offset_north_in_meters": 300
+  },
+  "Nannewiid": {
+    "lat": 52.95121,
+    "lon": 5.87152,
+    "water": "Nannewiid",
+    "offset_east_in_meters": -340,
+    "offset_north_in_meters": -300
+  },
+  "Pottenstrand": {
+    "lat": 53.03418,
+    "lon": 5.72644,
+    "water": "Snitser Mar",
+    "offset_east_in_meters": -80,
+    "offset_north_in_meters": 190
+  },
+  "Indijk": {
+    "lat": 52.94334,
+    "lon": 5.59711,
+    "water": "Hegemer Mar",
+    "offset_east_in_meters": -260,
+    "offset_north_in_meters": 340
+  },
+  "Rohel": {
+    "lat": 52.91195,
+    "lon": 5.80724,
+    "water": "Tsjûkemar",
+    "offset_east_in_meters": 0,
+    "offset_north_in_meters": -380
+  },
+  "Elahuizen De Lange Hoek": {
+    "lat": 52.93899,
+    "lon": 5.56222,
+    "water": "Fluessen",
+    "offset_east_in_meters": -340,
+    "offset_north_in_meters": 300
+  },
+  "Delfstrahuizen": {
+    "lat": 52.87831,
+    "lon": 5.81624,
+    "water": "Tsjûkemar",
+    "offset_east_in_meters": -40,
+    "offset_north_in_meters": 390
+  },
+  "Zwem- en surfcentrum Balk": {
+    "lat": 52.90731,
+    "lon": 5.59753,
+    "water": "Sleattemer Mar",
+    "offset_east_in_meters": 380,
+    "offset_north_in_meters": 110
+  },
+  "Aldegeaster Brekken": {
+    "lat": 52.99707,
+    "lon": 5.54479,
+    "water": "Aldegeaster Brekken",
+    "offset_east_in_meters": -380,
+    "offset_north_in_meters": -240
+  },
+  "Terherne": {
+    "lat": 53.04103,
+    "lon": 5.76655,
+    "water": "Snitser Mar",
+    "offset_east_in_meters": -430,
+    "offset_north_in_meters": 110
+  },
+  "It Wiid Earnewâld": {
+    "lat": 53.13162,
+    "lon": 5.95638,
+    "water": "It Wiid",
+    "offset_east_in_meters": -110,
+    "offset_north_in_meters": 260
+  },
+  "Lemsterstrand": {
+    "lat": 52.84381,
+    "lon": 5.69871,
+    "water": "IJsselmeer",
+    "offset_east_in_meters": -410,
+    "offset_north_in_meters": -380
+  }
+}
